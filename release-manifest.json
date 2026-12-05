@@ -18,9 +18,9 @@
     "rights_restricted_question_count": 35,
     "rights_note": "再配布許諾を確認できないため、質問本文は掲載せず公式調査票を案内しています。"
   },
-  "papers": 306,
+  "papers": 308,
   "files": {
-    "index.html": "c6e0b56be0e6f39645263d5a22c98c72d565d5a52805af24bd19a75bb71ce408",
+    "index.html": "c863eabe657dec53b25dc82211956d54ddce3d59e620afa9527515bc98b8f231",
     "app.js": "569629a7eee37f0cbad019861ac3780620a2be19a81d5945d645ea34cace2cf9",
     "style.css": "2d6b9083298f2079a50ed654db48384064e11f2c47c5fd01b2b27bdf505a0d86",
     "survey.js": "3b1f17fc5f5b2d42c47f530e6f4c3f2d08953960bbc4ef1c3a842cf061502556",
@@ -29,11 +29,11 @@
     "data/survey-data.js": "2406a9f461cef14217da0ae70327b0ae635f5a745761b8940b1998e4def19580",
     "data/questionnaire-texts.json": "6cd85298142a65a877147c85a8b4b99c720bacb0129275b40ef7c4f66897c573",
     "data/questionnaire-texts.js": "194ccf15dcad664beecc9288750b96c4f2cdb695c3ad255c0d9de3044f5666c8",
-    "data/jaxmaps.json": "57fba41837d095d0d0af7185a144a5540ee6290defb9446a97cac0b1bd3b0952",
+    "data/jaxmaps.json": "bd393b21885e21d636821b4da40348ed2333b2af602550914ae1918f5d666aa1",
     "data/scales.json": "37551c1d67fd0df63b841528ae0639dfad30e4ff154521bf640736d7b3e5a486",
-    "data/survey_crosswalk.json": "d0fd6239b0242335973c20058d81c113b34a5a9888049b507df251d743e4db74",
+    "data/survey_crosswalk.json": "2fd0f7df489942d1565e1c37b3f71dbf12a005d0218b10bf081455cb98089d08",
     "data/schema.json": "6d58e6dcbbcab78aa806718b7f11a50d9c8e8ef6dedc5a16aa2b0cc3aac5ed38",
     "data/gold_waves_verified.json": "e36315a5a154515c7c442689384ec7cacc2c11675fd4008a7ec9200f96acc1e5",
-    "updates.html": "e9140a382d648c2c4c87661ee17225d919281c3e5da2443a1aaaf02f571d52f7"
+    "updates.html": "2ec01446e35b78466c76abb071e9a833587b4e3c7ec279d97dd798d4c05bdaf1"
   }
 }
